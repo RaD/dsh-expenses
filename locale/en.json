@@ -1,0 +1,7 @@
+{
+  "meta": {
+    "title": "Expenses",
+    "description": "Shows token usage, model requests, tool calls, and estimated costs for every session.",
+    "detail": "docs/DETAIL.md"
+  }
+}
